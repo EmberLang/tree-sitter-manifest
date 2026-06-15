@@ -1,6 +1,6 @@
 [package]
-name = "tree-sitter-ember-manifest"
-description = "Ember Manifest language support"
+name = "tree-sitter-peeper-manifest"
+description = "Peeper Manifest language support"
 version = "0.0.1"
 authors = ["itsfuad"]
 license = "MIT"
