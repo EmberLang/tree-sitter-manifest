@@ -1,6 +1,7 @@
 {
   "name": "tree-sitter-peeper-manifest",
   "version": "0.0.1",
+  "type": "module",
   "description": "peeper-manifest grammar for tree-sitter",
   "main": "bindings/node",
   "keywords": [

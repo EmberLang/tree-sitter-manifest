@@ -7,7 +7,7 @@
       "title": "PeeperManifest",
       "scope": "source.peeper_manifest",
       "file-types": [
-        ".peep.toml"
+        "peep.toml"
       ],
       "injection-regex": "^peeper_manifest$",
       "class-name": "TreeSitterPeeperManifest"

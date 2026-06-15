@@ -1,4 +1,4 @@
-module.exports = grammar({
+export default grammar({
   name: "peeper_manifest",
 
   extras: ($) => [/\s/, $.comment],
